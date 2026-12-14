@@ -1,0 +1,88 @@
+start B 12/14/2026 09:46:46
+git: C:\Program Files\Git\cmd\git.exe
+gh : C:\Program Files\GitHub CLI\gh.exe
+docs: C:\Users\Administrator\Documents  git-m exists: True
+  saved C:\Users\Administrator\Downloads\CLOUDPLUS-Documentation-Homelab\_gitlab\frames\login-0001.png
+  saved C:\Users\Administrator\Downloads\CLOUDPLUS-Documentation-Homelab\_gitlab\frames\login-0002.png
+  saved C:\Users\Administrator\Downloads\CLOUDPLUS-Documentation-Homelab\_gitlab\frames\login-0003.png
+  saved C:\Users\Administrator\Downloads\CLOUDPLUS-Documentation-Homelab\_gitlab\frames\login-0004.png
+  saved C:\Users\Administrator\Downloads\CLOUDPLUS-Documentation-Homelab\_gitlab\frames\login-0005.png
+  saved C:\Users\Administrator\Downloads\CLOUDPLUS-Documentation-Homelab\_gitlab\frames\login-0006.png
+  saved C:\Users\Administrator\Downloads\CLOUDPLUS-Documentation-Homelab\_gitlab\frames\login-0007.png
+  saved C:\Users\Administrator\Downloads\CLOUDPLUS-Documentation-Homelab\_gitlab\frames\login-0008.png
+  saved C:\Users\Administrator\Downloads\CLOUDPLUS-Documentation-Homelab\_gitlab\frames\login-0009.png
+  saved C:\Users\Administrator\Downloads\CLOUDPLUS-Documentation-Homelab\_gitlab\frames\login-0010.png
+  saved C:\Users\Administrator\Downloads\CLOUDPLUS-Documentation-Homelab\_gitlab\frames\login-0011.png
+  saved C:\Users\Administrator\Downloads\CLOUDPLUS-Documentation-Homelab\_gitlab\frames\login-0012.png
+  saved C:\Users\Administrator\Downloads\CLOUDPLUS-Documentation-Homelab\_gitlab\frames\login-0013.png
+  saved C:\Users\Administrator\Downloads\CLOUDPLUS-Documentation-Homelab\_gitlab\frames\login-0014.png
+  saved C:\Users\Administrator\Downloads\CLOUDPLUS-Documentation-Homelab\_gitlab\frames\login-0015.png
+  saved C:\Users\Administrator\Downloads\CLOUDPLUS-Documentation-Homelab\_gitlab\frames\login-0016.png
+  saved C:\Users\Administrator\Downloads\CLOUDPLUS-Documentation-Homelab\_gitlab\frames\login-0017.png
+  saved C:\Users\Administrator\Downloads\CLOUDPLUS-Documentation-Homelab\_gitlab\frames\login-0018.png
+  saved C:\Users\Administrator\Downloads\CLOUDPLUS-Documentation-Homelab\_gitlab\frames\login-0019.png
+  saved C:\Users\Administrator\Downloads\CLOUDPLUS-Documentation-Homelab\_gitlab\frames\login-0020.png
+  saved C:\Users\Administrator\Downloads\CLOUDPLUS-Documentation-Homelab\_gitlab\frames\login-0021.png
+  saved C:\Users\Administrator\Downloads\CLOUDPLUS-Documentation-Homelab\_gitlab\frames\login-0022.png
+  saved C:\Users\Administrator\Downloads\CLOUDPLUS-Documentation-Homelab\_gitlab\frames\login-0023.png
+  saved C:\Users\Administrator\Downloads\CLOUDPLUS-Documentation-Homelab\_gitlab\frames\login-0024.png
+  saved C:\Users\Administrator\Downloads\CLOUDPLUS-Documentation-Homelab\_gitlab\frames\login-0025.png
+  saved C:\Users\Administrator\Downloads\CLOUDPLUS-Documentation-Homelab\_gitlab\frames\login-0026.png
+  saved C:\Users\Administrator\Downloads\CLOUDPLUS-Documentation-Homelab\_gitlab\frames\login-0027.png
+  saved C:\Users\Administrator\Downloads\CLOUDPLUS-Documentation-Homelab\_gitlab\frames\login-0028.png
+  saved C:\Users\Administrator\Downloads\CLOUDPLUS-Documentation-Homelab\_gitlab\frames\login-0029.png
+  saved C:\Users\Administrator\Downloads\CLOUDPLUS-Documentation-Homelab\_gitlab\frames\login-0030.png
+  saved C:\Users\Administrator\Downloads\CLOUDPLUS-Documentation-Homelab\_gitlab\frames\login-0031.png
+  saved C:\Users\Administrator\Downloads\CLOUDPLUS-Documentation-Homelab\_gitlab\frames\login-0032.png
+  saved C:\Users\Administrator\Downloads\CLOUDPLUS-Documentation-Homelab\_gitlab\frames\login-0033.png
+  saved C:\Users\Administrator\Downloads\CLOUDPLUS-Documentation-Homelab\_gitlab\frames\login-0034.png
+  saved C:\Users\Administrator\Downloads\CLOUDPLUS-Documentation-Homelab\_gitlab\frames\login-0035.png
+  saved C:\Users\Administrator\Downloads\CLOUDPLUS-Documentation-Homelab\_gitlab\frames\login-0036.png
+  saved C:\Users\Administrator\Downloads\CLOUDPLUS-Documentation-Homelab\_gitlab\frames\login-0037.png
+  saved C:\Users\Administrator\Downloads\CLOUDPLUS-Documentation-Homelab\_gitlab\frames\login-0038.png
+  saved C:\Users\Administrator\Downloads\CLOUDPLUS-Documentation-Homelab\_gitlab\frames\login-0039.png
+  saved C:\Users\Administrator\Downloads\CLOUDPLUS-Documentation-Homelab\_gitlab\frames\login-0040.png
+step 29-auth-status
+  saved C:\Users\Administrator\Downloads\CLOUDPLUS-Documentation-Homelab\img\git\29-auth-status.png
+gh user: Gabi-comm
+step 30-repo-create
+  saved C:\Users\Administrator\Downloads\CLOUDPLUS-Documentation-Homelab\img\git\30-repo-create.png
+  no window 'git-m'
+step 32-daily-push
+  saved C:\Users\Administrator\Downloads\CLOUDPLUS-Documentation-Homelab\img\git\32-daily-push.png
+step 33-push-branch
+  saved C:\Users\Administrator\Downloads\CLOUDPLUS-Documentation-Homelab\img\git\33-push-branch.png
+step 34-clone
+  saved C:\Users\Administrator\Downloads\CLOUDPLUS-Documentation-Homelab\img\git\34-clone.png
+step x-web-edit
+step 35-pull
+  saved C:\Users\Administrator\Downloads\CLOUDPLUS-Documentation-Homelab\img\git\35-pull.png
+step 36-conflict
+  saved C:\Users\Administrator\Downloads\CLOUDPLUS-Documentation-Homelab\img\git\36-conflict.png
+step 37-conflict-status
+  saved C:\Users\Administrator\Downloads\CLOUDPLUS-Documentation-Homelab\img\git\37-conflict-status.png
+  saved C:\Users\Administrator\Downloads\CLOUDPLUS-Documentation-Homelab\img\git\38-conflict-notepad.png
+step 39-resolve
+  saved C:\Users\Administrator\Downloads\CLOUDPLUS-Documentation-Homelab\img\git\39-resolve.png
+step 40-team-repo
+  saved C:\Users\Administrator\Downloads\CLOUDPLUS-Documentation-Homelab\img\git\40-team-repo.png
+step 41-member-branch
+  saved C:\Users\Administrator\Downloads\CLOUDPLUS-Documentation-Homelab\img\git\41-member-branch.png
+  saved C:\Users\Administrator\Downloads\CLOUDPLUS-Documentation-Homelab\img\git\41b-profile-notepad.png
+step 42-pr-create
+  saved C:\Users\Administrator\Downloads\CLOUDPLUS-Documentation-Homelab\img\git\42-pr-create.png
+step 43-pr-list
+  saved C:\Users\Administrator\Downloads\CLOUDPLUS-Documentation-Homelab\img\git\43-pr-list.png
+step 44-pr-approve-own
+  saved C:\Users\Administrator\Downloads\CLOUDPLUS-Documentation-Homelab\img\git\44-pr-approve-own.png
+step 45-pr-merge
+  saved C:\Users\Administrator\Downloads\CLOUDPLUS-Documentation-Homelab\img\git\45-pr-merge.png
+step 46-sync
+  saved C:\Users\Administrator\Downloads\CLOUDPLUS-Documentation-Homelab\img\git\46-sync.png
+step 47-revert
+  saved C:\Users\Administrator\Downloads\CLOUDPLUS-Documentation-Homelab\img\git\47-revert.png
+step 48-stash
+  saved C:\Users\Administrator\Downloads\CLOUDPLUS-Documentation-Homelab\img\git\48-stash.png
+step 49-release
+  saved C:\Users\Administrator\Downloads\CLOUDPLUS-Documentation-Homelab\img\git\49-release.png
+PART B DONE

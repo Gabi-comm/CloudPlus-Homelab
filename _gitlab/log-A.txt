@@ -1,0 +1,59 @@
+start A 12/14/2026 09:43:37
+git: C:\Program Files\Git\cmd\git.exe
+gh : C:\Program Files\GitHub CLI\gh.exe
+docs: C:\Users\Administrator\Documents  git-m exists: True
+removed old lab git-m
+step 01-versions
+  saved C:\Users\Administrator\Downloads\CLOUDPLUS-Documentation-Homelab\img\git\01-versions.png
+step 02-config
+  saved C:\Users\Administrator\Downloads\CLOUDPLUS-Documentation-Homelab\img\git\02-config.png
+step 03-init
+  saved C:\Users\Administrator\Downloads\CLOUDPLUS-Documentation-Homelab\img\git\03-init.png
+step 04-untracked
+  saved C:\Users\Administrator\Downloads\CLOUDPLUS-Documentation-Homelab\img\git\04-untracked.png
+step 05-staged
+  saved C:\Users\Administrator\Downloads\CLOUDPLUS-Documentation-Homelab\img\git\05-staged.png
+step 06-unstage
+  saved C:\Users\Administrator\Downloads\CLOUDPLUS-Documentation-Homelab\img\git\06-unstage.png
+step 07-commit
+  saved C:\Users\Administrator\Downloads\CLOUDPLUS-Documentation-Homelab\img\git\07-commit.png
+step 08-amend
+  saved C:\Users\Administrator\Downloads\CLOUDPLUS-Documentation-Homelab\img\git\08-amend.png
+step 09-update-ref
+  saved C:\Users\Administrator\Downloads\CLOUDPLUS-Documentation-Homelab\img\git\09-update-ref.png
+step 10-unstage-all
+  saved C:\Users\Administrator\Downloads\CLOUDPLUS-Documentation-Homelab\img\git\10-unstage-all.png
+step 11-more-changes
+  saved C:\Users\Administrator\Downloads\CLOUDPLUS-Documentation-Homelab\img\git\11-more-changes.png
+step 12-commit-all
+  saved C:\Users\Administrator\Downloads\CLOUDPLUS-Documentation-Homelab\img\git\12-commit-all.png
+step 13-nothing
+  saved C:\Users\Administrator\Downloads\CLOUDPLUS-Documentation-Homelab\img\git\13-nothing.png
+step 14-env
+  saved C:\Users\Administrator\Downloads\CLOUDPLUS-Documentation-Homelab\img\git\14-env.png
+  saved C:\Users\Administrator\Downloads\CLOUDPLUS-Documentation-Homelab\img\git\15-gitignore-notepad.png
+step 16-ignored
+  saved C:\Users\Administrator\Downloads\CLOUDPLUS-Documentation-Homelab\img\git\16-ignored.png
+step 17-commit-gitignore
+  saved C:\Users\Administrator\Downloads\CLOUDPLUS-Documentation-Homelab\img\git\17-commit-gitignore.png
+step 18-branch
+  saved C:\Users\Administrator\Downloads\CLOUDPLUS-Documentation-Homelab\img\git\18-branch.png
+step 19-about
+  saved C:\Users\Administrator\Downloads\CLOUDPLUS-Documentation-Homelab\img\git\19-about.png
+step 20-switch
+  saved C:\Users\Administrator\Downloads\CLOUDPLUS-Documentation-Homelab\img\git\20-switch.png
+step 21-graph-all
+  saved C:\Users\Administrator\Downloads\CLOUDPLUS-Documentation-Homelab\img\git\21-graph-all.png
+step 22-fast-forward
+  saved C:\Users\Administrator\Downloads\CLOUDPLUS-Documentation-Homelab\img\git\22-fast-forward.png
+step 23-contact
+  saved C:\Users\Administrator\Downloads\CLOUDPLUS-Documentation-Homelab\img\git\23-contact.png
+step 24-main-change
+  saved C:\Users\Administrator\Downloads\CLOUDPLUS-Documentation-Homelab\img\git\24-main-change.png
+step 25-merge
+  saved C:\Users\Administrator\Downloads\CLOUDPLUS-Documentation-Homelab\img\git\25-merge.png
+step 26-remove
+  saved C:\Users\Administrator\Downloads\CLOUDPLUS-Documentation-Homelab\img\git\26-remove.png
+step 27-remote-empty
+  saved C:\Users\Administrator\Downloads\CLOUDPLUS-Documentation-Homelab\img\git\27-remote-empty.png
+PART A DONE
