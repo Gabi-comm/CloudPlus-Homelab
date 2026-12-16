@@ -178,3 +178,130 @@ become_method = sudo
 - **Note:** ctrl + O then ctrl + x to save
 
 ---
+
+### Create open ansible inventory
+
+```
+nano inventory.ini
+```
+
+### paste this inside
+
+```
+[lab]
+localhost ansible_connection=local
+```
+
+---
+
+### Set requirements/package of ansible to run
+
+```
+collections:
+    - name: community.docker
+     version: ">=3.8.0"
+    - name: community.general
+    - name: ansible.posix
+```
+
+- **Note:** ctrl + O then ctrl + x to save
+
+---
+
+### setting up for execution for three container execution
+
+```
+nano group_vars/all.yml
+```
+
+### paste this
+
+```
+project_root: "{{ inventory_dir }}"
+images_dir: "{{ project_root }}/images"
+build_dir: "{{ project_root }}/build"
+
+lab_user: "{{ lookup('env', 'SUDO_USER') or lookup('env', 'USER') }}"
+
+timezone: Asia/Manila
+
+web_src: /mnt/c/Users/Fenrilis/Documents/GitHub/CLOUDPLUS/web
+web_files:
+  - sample.html
+  - login.html
+web_index: sample.html
+web_root: /var/www/cloudplus
+```
+
+- **Note:** change lab_m to the prev. m value, CHANGE THE FIRST LINE ONLY (lab_m: 67)
+
+```
+
+lab_m: 67
+docker_network:
+  name: cloudplus_net
+  subnet: "10.{{ lab_m }}.1.0/24"
+  gateway: "10.{{ lab_m }}.1.1"
+docker_dns:
+  - 1.1.1.1
+  - 8.8.8.8
+
+distros:
+  - name: ubuntu
+    container: web-ubuntu
+    ip: "10.{{ lab_m }}.1.210"
+    host_port: 8081
+    pkg: apt
+    nginx_user: www-data
+    rootfs_url: https://cloud-images.ubuntu.com/wsl/releases/24.04/current/ubuntu-noble-wsl-amd64-24.04lts.rootfs.tar.gz
+
+  - name: mint
+    container: web-mint
+    ip: "10.{{ lab_m }}.1.230"
+    host_port: 8082
+    pkg: apt
+    nginx_user: www-data
+    rootfs_url: ""
+    export_from: linuxmintd/mint22.3-amd64:latest
+
+  - name: rocky
+    container: web-rocky
+    ip: "10.{{ lab_m }}.1.220"
+    host_port: 8083
+    pkg: dnf
+    nginx_user: nginx
+    rootfs_url: https://dl.rockylinux.org/pub/rocky/9/images/x86_64/Rocky-9-WSL-Base.latest.x86_64.wsl
+```
+
+---
+
+### using jenkins for ansible to generate 3 docker containers
+
+```
+nano templates/Dockerfile.j2
+```
+
+### paste this
+
+```
+FROM cloudplus/{{ item.name }}-base:latest
+
+ENV container=docker
+{% if item.pkg == 'apt' %}
+ENV DEBIAN_FRONTEND=noninteractive
+RUN printf '#!/bin/sh\nexit 101\n' > /usr/sbin/policy-rc.d && chmod +x /usr/sbin/policy-rc.d \
+ && apt-get update \
+ && apt-get install -y --no-install-recommends nginx ca-certificates \
+ && rm -rf /var/lib/apt/lists/*
+{% else %}
+RUN dnf -y install nginx \
+ && dnf clean all
+{% endif %}
+
+RUN mkdir -p {{ web_root }}
+EXPOSE 80
+STOPSIGNAL SIGQUIT
+CMD ["nginx", "-g", "daemon off;"]
+```
+
+---
